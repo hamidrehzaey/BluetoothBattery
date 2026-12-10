@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: BluetoothBattery 1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 04:44+0330\n"
+"PO-Revision-Date: 2026-12-10 04:44+0330\n"
+"Last-Translator: Antigravity\n"
+"Language-Team: Persian <fa@li.org>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: globalPlugins/btBattery.py:246
+msgid "Announces the battery level of connected Bluetooth devices. Double-tap to open Bluetooth settings."
+msgstr "میزان باتری دستگاه‌های بلوتوث متصل را اعلام می‌کند. برای باز کردن تنظیمات بلوتوث دو بار بزنید."
+
+#: globalPlugins/btBattery.py:247
+msgid "Bluetooth Battery Reader"
+msgstr "خواننده باتری بلوتوث"
+
+#: globalPlugins/btBattery.py:263
+msgid "No device with battery reporting capabilities found."
+msgstr "دستگاهی با قابلیت اعلام باتری یافت نشد."
+
+#: globalPlugins/btBattery.py:268
+#, python-brace-format
+msgid "{name} {battery} percent"
+msgstr "{name} {battery} درصد"
+
+#: globalPlugins/btBattery.py:273
+msgid "Error retrieving Bluetooth battery information."
+msgstr "خطا در دریافت اطلاعات باتری بلوتوث."
+
+#: globalPlugins/btBattery.py:278
+msgid "Bluetooth Management"
+msgstr "مدیریت بلوتوث"

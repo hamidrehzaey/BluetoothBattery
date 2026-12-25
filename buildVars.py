@@ -27,7 +27,7 @@ addon_info = {
 Press once to announce the name and battery percentage of connected Bluetooth devices.
 Press twice to open Windows Bluetooth settings."""),
 	# version
-	"addon_version": "2026.3.1",
+	"addon_version": "2026.3.3",
 	# Author(s)
 	"addon_author": "Hamid Rezaei",
 	# URL for the add-on documentation support
@@ -39,7 +39,7 @@ Press twice to open Windows Bluetooth settings."""),
 	# Minimum NVDA version supported (e.g. "2018.3.0", minor version is optional)
 	"addon_minimumNVDAVersion": "2019.3",
 	# Last NVDA version supported/tested (e.g. "2018.4.0", ideally more recent than minimum version)
-	"addon_lastTestedNVDAVersion": "2026.2",
+	"addon_lastTestedNVDAVersion": "2026.3",
 	# Add-on update channel (default is None, denoting stable releases,
 	# and for development releases, use "dev".)
 	# Do not change unless you know what you are doing!
